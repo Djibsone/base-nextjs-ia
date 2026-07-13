@@ -24,10 +24,14 @@ export default function RootLayout({
 }>) {
   return (
     <html
-      lang="en"
+      lang="fr"
       className={`${geistSans.variable} ${geistMono.variable} h-full antialiased`}
     >
-      <body className="min-h-full flex flex-col">{children}</body>
+      <body className="min-h-full flex flex-col">
+        <header>Navigation principale</header>
+        {children}
+        <footer>Footer global</footer>
+      </body>
     </html>
   );
 }
